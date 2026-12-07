@@ -1,1 +1,14 @@
-/* Add CSS Styling */
+.yesBtn,
+.noBtn {
+    font-size: 28px;
+    font-family: 'Times New Roman' Helvetica, sans-serif;
+}
+
+.yesBtn {
+    background-color: black;
+    color: white;
+}
+
+.noBtn {
+    background-color: yellow;
+}
