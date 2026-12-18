@@ -15,11 +15,27 @@ body {
   justify-content: center;
 }
 
+.container {
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bolder;
+  font-size: 20px;
+}
+
 .modal {
   background: white;
   width: 480px;
   border-radius: 10px;
   box-shadow: 2px 4px 16px rgba(0,0,0,.2);
+  padding: 1rem;
+  gap: 1rem;
+  display: flex;
+  flex-direction: row;
 }
 
 .icon {
@@ -31,6 +47,7 @@ body {
   height: 42px;
   border-radius: 50%;
   display: flex;
+  flex-shrink: 0;
   align-items: center;
   justify-content: center;
 }
@@ -54,6 +71,13 @@ button {
   cursor: pointer;
   padding: 8px 16px;
   border-radius: 8px;
+  
+}
+
+.container-button {
+  display: flex;
+  flex-grow: 0;
+  gap: 10px;
 }
 
 button.continue {
